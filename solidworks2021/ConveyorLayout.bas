@@ -19,7 +19,7 @@ Sub Main()
     Dim foldedAngle As Double
     Dim endX As Double
     Dim endY As Double
-    Dim status As Long
+    Dim status As Boolean
 
     ' Keep synchronized with config/design_parameters.json.
     fixedLength = 6#
@@ -28,9 +28,9 @@ Sub Main()
     foldDeg = 90#
 
     Set swApp = Application.SldWorks
-    Set swModel = swApp.NewDocument("", 0, 0, 0)
+    Set swModel = swApp.NewPart
     If swModel Is Nothing Then
-        MsgBox "Unable to create a new part document. Check the active SOLIDWORKS template.", vbCritical
+        MsgBox "Unable to create a new part document. Check the default part template.", vbCritical
         Exit Sub
     End If
 
