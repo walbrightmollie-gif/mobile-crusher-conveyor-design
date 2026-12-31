@@ -1,0 +1,44 @@
+{
+  "project": {
+    "name": "移动式破碎机主出料输送机",
+    "revision": "A",
+    "design_stage": "方案设计",
+    "units": "mm, degree, t/h"
+  },
+  "conveyor": {
+    "drum_center_distance_mm": 8000,
+    "distance_interpretation": "provisional_total_belt_centerline_length",
+    "belt_width_mm": 800,
+    "capacity_tph": 250,
+    "maximum_lump_size_mm": 150,
+    "materials": ["limestone", "granite", "construction_waste"],
+    "nominal_incline_deg": 20,
+    "incline_min_deg": 15,
+    "incline_max_deg": 25,
+    "fixed_section_length_mm": 6000,
+    "folding_section_length_mm": 2000,
+    "head_fold_angle_deg": 90,
+    "head_fold_direction": "downward",
+    "drive": "head_electric_drum",
+    "lift_actuator": "single_central_hydraulic_cylinder",
+    "fold_actuators": "two_side_hydraulic_cylinders"
+  },
+  "structure": {
+    "frame_material": "Q355B",
+    "construction": "brake_formed_welded_plate",
+    "plate_thickness_mm": null,
+    "status": "plate thickness and structural sizing to be confirmed"
+  },
+  "unknowns": [
+    "bulk density for each material",
+    "belt speed",
+    "material size distribution and surcharge angle",
+    "belt trough angle and idler spacing",
+    "belt mass and rotating-equipment masses",
+    "dynamic, impact, start-up and braking loads",
+    "drive power, belt tension and take-up arrangement",
+    "hydraulic cylinder geometry, pressure and force",
+    "transport envelope, center of gravity and stability criteria",
+    "structural plate thickness, bend radius, weld details and fatigue duty"
+  ]
+}
