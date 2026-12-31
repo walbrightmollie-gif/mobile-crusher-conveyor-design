@@ -32,8 +32,8 @@
   "structure": {
     "frame_material": "Q355B",
     "construction": "brake_formed_welded_plate",
-    "plate_thickness_mm": null,
-    "status": "plate thickness and structural sizing to be confirmed"
+    "plate_thickness_mm": 5,
+    "status": "5 mm is a preliminary modeling input; structural adequacy is not yet verified"
   },
   "unknowns": [
     "bulk density for each material",
@@ -45,7 +45,7 @@
     "drive power, belt tension and take-up arrangement",
     "hydraulic cylinder geometry, pressure and force",
     "transport envelope, center of gravity and stability criteria",
-    "structural plate thickness, bend radius, weld details and fatigue duty",
+    "structural plate thickness adequacy, bend radius, weld details and fatigue duty",
     "belt path geometry and required slack/take-up allowance through the folding hinge"
   ]
 }
