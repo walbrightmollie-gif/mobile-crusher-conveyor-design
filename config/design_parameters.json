@@ -7,7 +7,7 @@
   },
   "conveyor": {
     "drum_center_distance_mm": 8000,
-    "distance_interpretation": "provisional_total_belt_centerline_length",
+    "distance_interpretation": "belt_centerline_path_length_between_head_and_tail_drum_axes",
     "belt_width_mm": 800,
     "capacity_tph": 250,
     "maximum_lump_size_mm": 150,
@@ -22,6 +22,12 @@
     "drive": "head_electric_drum",
     "lift_actuator": "single_central_hydraulic_cylinder",
     "fold_actuators": "two_side_hydraulic_cylinders"
+  },
+  "geometry_scope": {
+    "8000_mm_definition": "Distance measured along the conveyor belt centerline path from the tail drum axis to the head drum axis.",
+    "section_length_sum_mm": 8000,
+    "calculation_pose": "fully_unfolded_conveying_position",
+    "incline_calculation_note": "Horizontal projection and vertical rise calculations assume the full 8000 mm centerline path is straight at the selected operating incline; they do not describe the folded transport pose."
   },
   "structure": {
     "frame_material": "Q355B",
@@ -39,6 +45,7 @@
     "drive power, belt tension and take-up arrangement",
     "hydraulic cylinder geometry, pressure and force",
     "transport envelope, center of gravity and stability criteria",
-    "structural plate thickness, bend radius, weld details and fatigue duty"
+    "structural plate thickness, bend radius, weld details and fatigue duty",
+    "belt path geometry and required slack/take-up allowance through the folding hinge"
   ]
 }
